@@ -1,0 +1,276 @@
+{
+  "rows": 6607,
+  "columns": 20,
+  "duplicate_rows": 0,
+  "raw_exam_score_min": 55.0,
+  "raw_exam_score_max": 101.0,
+  "capped_rows": 1,
+  "missing_rows_total": 229,
+  "missing_by_column": {
+    "Teacher_Quality": {
+      "count": 78,
+      "percent": 1.18
+    },
+    "Parental_Education_Level": {
+      "count": 90,
+      "percent": 1.36
+    },
+    "Distance_from_Home": {
+      "count": 67,
+      "percent": 1.01
+    }
+  },
+  "numeric_correlations_with_target": {
+    "Attendance": 0.5812,
+    "Hours_Studied": 0.4456,
+    "Previous_Scores": 0.1751,
+    "Tutoring_Sessions": 0.1565,
+    "Physical_Activity": 0.0278,
+    "Sleep_Hours": -0.017
+  },
+  "numeric_stats": {
+    "Hours_Studied": {
+      "min": 1.0,
+      "q1": 16.0,
+      "median": 20.0,
+      "mean": 19.98,
+      "q3": 24.0,
+      "max": 44.0,
+      "std": 5.99
+    },
+    "Attendance": {
+      "min": 60.0,
+      "q1": 70.0,
+      "median": 80.0,
+      "mean": 79.98,
+      "q3": 90.0,
+      "max": 100.0,
+      "std": 11.55
+    },
+    "Sleep_Hours": {
+      "min": 4.0,
+      "q1": 6.0,
+      "median": 7.0,
+      "mean": 7.03,
+      "q3": 8.0,
+      "max": 10.0,
+      "std": 1.47
+    },
+    "Previous_Scores": {
+      "min": 50.0,
+      "q1": 63.0,
+      "median": 75.0,
+      "mean": 75.07,
+      "q3": 88.0,
+      "max": 100.0,
+      "std": 14.4
+    },
+    "Tutoring_Sessions": {
+      "min": 0.0,
+      "q1": 1.0,
+      "median": 1.0,
+      "mean": 1.49,
+      "q3": 2.0,
+      "max": 8.0,
+      "std": 1.23
+    },
+    "Physical_Activity": {
+      "min": 0.0,
+      "q1": 2.0,
+      "median": 3.0,
+      "mean": 2.97,
+      "q3": 4.0,
+      "max": 6.0,
+      "std": 1.03
+    },
+    "Exam_Score": {
+      "min": 55.0,
+      "q1": 65.0,
+      "median": 67.0,
+      "mean": 67.24,
+      "q3": 69.0,
+      "max": 100.0,
+      "std": 3.89
+    }
+  },
+  "categorical_means": {
+    "Parental_Involvement": {
+      "Low": {
+        "count": 1337,
+        "mean_exam_score": 66.36
+      },
+      "Medium": {
+        "count": 3362,
+        "mean_exam_score": 67.1
+      },
+      "High": {
+        "count": 1908,
+        "mean_exam_score": 68.09
+      }
+    },
+    "Access_to_Resources": {
+      "Low": {
+        "count": 1313,
+        "mean_exam_score": 66.2
+      },
+      "Medium": {
+        "count": 3319,
+        "mean_exam_score": 67.13
+      },
+      "High": {
+        "count": 1975,
+        "mean_exam_score": 68.09
+      }
+    },
+    "Motivation_Level": {
+      "Low": {
+        "count": 1937,
+        "mean_exam_score": 66.75
+      },
+      "Medium": {
+        "count": 3351,
+        "mean_exam_score": 67.33
+      },
+      "High": {
+        "count": 1319,
+        "mean_exam_score": 67.7
+      }
+    },
+    "Family_Income": {
+      "Low": {
+        "count": 2672,
+        "mean_exam_score": 66.85
+      },
+      "Medium": {
+        "count": 2666,
+        "mean_exam_score": 67.33
+      },
+      "High": {
+        "count": 1269,
+        "mean_exam_score": 67.84
+      }
+    },
+    "Teacher_Quality": {
+      "Low": {
+        "count": 657,
+        "mean_exam_score": 66.75
+      },
+      "Medium": {
+        "count": 3925,
+        "mean_exam_score": 67.11
+      },
+      "High": {
+        "count": 1947,
+        "mean_exam_score": 67.68
+      }
+    },
+    "Peer_Influence": {
+      "Negative": {
+        "count": 1377,
+        "mean_exam_score": 66.56
+      },
+      "Neutral": {
+        "count": 2592,
+        "mean_exam_score": 67.2
+      },
+      "Positive": {
+        "count": 2638,
+        "mean_exam_score": 67.62
+      }
+    },
+    "Parental_Education_Level": {
+      "High School": {
+        "count": 3223,
+        "mean_exam_score": 66.89
+      },
+      "College": {
+        "count": 1989,
+        "mean_exam_score": 67.32
+      },
+      "Postgraduate": {
+        "count": 1305,
+        "mean_exam_score": 67.97
+      }
+    },
+    "Distance_from_Home": {
+      "Near": {
+        "count": 3884,
+        "mean_exam_score": 67.51
+      },
+      "Moderate": {
+        "count": 1998,
+        "mean_exam_score": 66.98
+      },
+      "Far": {
+        "count": 658,
+        "mean_exam_score": 66.46
+      }
+    },
+    "Extracurricular_Activities": {
+      "No": {
+        "count": 2669,
+        "mean_exam_score": 66.93
+      },
+      "Yes": {
+        "count": 3938,
+        "mean_exam_score": 67.44
+      }
+    },
+    "Internet_Access": {
+      "No": {
+        "count": 499,
+        "mean_exam_score": 66.53
+      },
+      "Yes": {
+        "count": 6108,
+        "mean_exam_score": 67.29
+      }
+    },
+    "School_Type": {
+      "Private": {
+        "count": 2009,
+        "mean_exam_score": 67.29
+      },
+      "Public": {
+        "count": 4598,
+        "mean_exam_score": 67.21
+      }
+    },
+    "Learning_Disabilities": {
+      "No": {
+        "count": 5912,
+        "mean_exam_score": 67.35
+      },
+      "Yes": {
+        "count": 695,
+        "mean_exam_score": 66.27
+      }
+    },
+    "Gender": {
+      "Female": {
+        "count": 2793,
+        "mean_exam_score": 67.24
+      },
+      "Male": {
+        "count": 3814,
+        "mean_exam_score": 67.23
+      }
+    }
+  },
+  "figures": [
+    "01_exam_score_distribution.png",
+    "02_missing_values.png",
+    "03_correlation_heatmap.png",
+    "04_numeric_vs_score.png",
+    "05_ordinal_features_vs_score.png",
+    "06_binary_features_vs_score.png",
+    "07_numeric_distributions.png"
+  ],
+  "key_insights": [
+    "The dataset contains 6,607 student records and 20 columns (19 features + Exam_Score) with 0 duplicate rows.",
+    "Raw Exam_Score ranged from 55 to 101; 1 row(s) above 100 were capped at 100.",
+    "Exam_Score is tightly concentrated around 67.24 (median 67.00, IQR 65\u201369).",
+    "Strongest numeric correlations with Exam_Score: Attendance (r = 0.581), Hours_Studied (r = 0.446), and Previous_Scores (r = 0.175).",
+    "Only 3 columns have missing values (229 rows total): Teacher_Quality (78), Parental_Education_Level (90), Distance_from_Home (67)."
+  ]
+}

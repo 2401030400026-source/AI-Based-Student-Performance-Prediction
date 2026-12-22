@@ -1,0 +1,212 @@
+{
+  "best_model": "Linear Regression",
+  "selection_criterion": "Lowest 5-fold cross-validation RMSE (CV_RMSE_Mean) on training split",
+  "trained_at": "2026-12-21 21:50:04",
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 5285,
+  "test_rows": 1322,
+  "total_rows": 6607,
+  "capped_rows": 1,
+  "max_exam_score": 100,
+  "target_column": "Exam_Score",
+  "best_metrics": {
+    "Model": "Linear Regression",
+    "CV_RMSE_Mean": 2.0846,
+    "CV_RMSE_Std": 0.1839,
+    "CV_R2_Mean": 0.7167,
+    "Train_R2": 0.7173,
+    "Test_MAE": 0.4442,
+    "Test_RMSE": 1.7994,
+    "Test_R2": 0.7709,
+    "Fit_Time_Sec": 0.57
+  },
+  "residual_stats": {
+    "mean": -0.0472,
+    "std": 1.7995,
+    "max_abs_error": 27.8508,
+    "within_2_points_pct": 99.47,
+    "within_5_points_pct": 99.47
+  },
+  "feature_importance": [
+    {
+      "feature": "Attendance",
+      "importance_mean": 0.7456,
+      "importance_std": 0.0157
+    },
+    {
+      "feature": "Hours_Studied",
+      "importance_mean": 0.4526,
+      "importance_std": 0.0221
+    },
+    {
+      "feature": "Access_to_Resources",
+      "importance_mean": 0.0675,
+      "importance_std": 0.006
+    },
+    {
+      "feature": "Previous_Scores",
+      "importance_mean": 0.0666,
+      "importance_std": 0.0045
+    },
+    {
+      "feature": "Parental_Involvement",
+      "importance_mean": 0.0664,
+      "importance_std": 0.0051
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "importance_mean": 0.0501,
+      "importance_std": 0.0039
+    },
+    {
+      "feature": "Parental_Education_Level",
+      "importance_mean": 0.0224,
+      "importance_std": 0.0018
+    },
+    {
+      "feature": "Family_Income",
+      "importance_mean": 0.0212,
+      "importance_std": 0.003
+    },
+    {
+      "feature": "Motivation_Level",
+      "importance_mean": 0.0207,
+      "importance_std": 0.0028
+    },
+    {
+      "feature": "Peer_Influence",
+      "importance_mean": 0.0199,
+      "importance_std": 0.0017
+    },
+    {
+      "feature": "Teacher_Quality",
+      "importance_mean": 0.015,
+      "importance_std": 0.0026
+    },
+    {
+      "feature": "Distance_from_Home",
+      "importance_mean": 0.0143,
+      "importance_std": 0.0024
+    },
+    {
+      "feature": "Extracurricular_Activities",
+      "importance_mean": 0.0087,
+      "importance_std": 0.0015
+    },
+    {
+      "feature": "Learning_Disabilities",
+      "importance_mean": 0.007,
+      "importance_std": 0.0006
+    },
+    {
+      "feature": "Internet_Access",
+      "importance_mean": 0.0068,
+      "importance_std": 0.0014
+    },
+    {
+      "feature": "Physical_Activity",
+      "importance_mean": 0.0048,
+      "importance_std": 0.0011
+    },
+    {
+      "feature": "Gender",
+      "importance_mean": 0.0001,
+      "importance_std": 0.0001
+    },
+    {
+      "feature": "School_Type",
+      "importance_mean": 0.0,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "Sleep_Hours",
+      "importance_mean": -0.0001,
+      "importance_std": 0.0001
+    }
+  ],
+  "linear_coefficients": [
+    {
+      "feature": "Attendance",
+      "coefficient": 2.2917
+    },
+    {
+      "feature": "Hours_Studied",
+      "coefficient": 1.7555
+    },
+    {
+      "feature": "Access_to_Resources",
+      "coefficient": 1.0484
+    },
+    {
+      "feature": "Parental_Involvement",
+      "coefficient": 1.0057
+    },
+    {
+      "feature": "Internet_Access_Yes",
+      "coefficient": 0.9581
+    },
+    {
+      "feature": "Learning_Disabilities_Yes",
+      "coefficient": -0.8538
+    },
+    {
+      "feature": "Previous_Scores",
+      "coefficient": 0.7078
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "coefficient": 0.6266
+    },
+    {
+      "feature": "Extracurricular_Activities_Yes",
+      "coefficient": 0.5774
+    },
+    {
+      "feature": "Family_Income",
+      "coefficient": 0.5388
+    },
+    {
+      "feature": "Teacher_Quality",
+      "coefficient": 0.5243
+    },
+    {
+      "feature": "Peer_Influence",
+      "coefficient": 0.5212
+    },
+    {
+      "feature": "Motivation_Level",
+      "coefficient": 0.5199
+    },
+    {
+      "feature": "Parental_Education_Level",
+      "coefficient": 0.482
+    },
+    {
+      "feature": "Distance_from_Home",
+      "coefficient": -0.4636
+    },
+    {
+      "feature": "Physical_Activity",
+      "coefficient": 0.1977
+    },
+    {
+      "feature": "Gender_Male",
+      "coefficient": -0.0255
+    },
+    {
+      "feature": "Sleep_Hours",
+      "coefficient": -0.0186
+    },
+    {
+      "feature": "School_Type_Public",
+      "coefficient": 0.0167
+    }
+  ],
+  "evaluation_figures": [
+    "08_model_comparison.png",
+    "09_actual_vs_predicted.png",
+    "10_residual_analysis.png",
+    "11_feature_importance.png"
+  ]
+}
